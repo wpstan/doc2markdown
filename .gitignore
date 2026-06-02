@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.mypy_cache/
+.pytest_cache/
+
+# 用户提供的 .doc / .docx（不要把真实文件入库）
+# 生成的小示例 file 仍然会被跟踪，因为下面显式允许
+examples/*.doc
+examples/*.docx
+!examples/sample.docx
+
+# 工具生成的输出
+*.md
+!README.md
+!examples/README.md
+!tests/README.md
+
+# 系统
+.DS_Store
+Thumbs.db
